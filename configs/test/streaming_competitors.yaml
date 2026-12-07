@@ -1,0 +1,38 @@
+# Competitor Reproduction Presets (Same CLIP-ReID ViT-B/16 Backbone, Single-Pass Causal)
+competitors:
+  source_only:
+    description: "Zero-adaptation frozen CLIP-ReID ViT-B/16 baseline + lr=0 PG-DU sanity test"
+  temp_stream:
+    description: "TEMP* (IJCNN 2024) ported to causal streaming gallery with Top-50 cosine entropy + L2-SP on LayerNorms"
+    lr: 3.5e-4
+    l2sp_weight: 1.0e-4
+  praise_stream:
+    description: "PRAISE (arXiv:2610.27944) ported to causal streaming gallery with query-conditioned thin-QR ACS"
+    lr: 5.0e-4
+    top_r: 10
+  s2p_stream:
+    description: "S^2P (WACV 2024) source-free relational similarity preservation + online InfoNCE on LoRA-Last6"
+    lr: 1.0e-4
+    lam_kd: 1.0
+  cotta_stream:
+    description: "CoTTA (CVPR 2022) EMA teacher (0.99) + 4-view augmentation averaging + stochastic restoration (p=0.01)"
+    lr: 3.5e-4
+    p_rst: 0.01
+  sar_stream:
+    description: "SAR (ICLR 2023) reliable Top-50 entropy filtering (E < 0.4 ln 50) + 2-step SAM (rho=0.05) + reset"
+    lr: 3.5e-4
+    rho: 0.05
+  pure_visual:
+    description: "Ablated POLAR-ReID with MNN + Abstention InfoNCE + Dual Queue, WITHOUT ORPS semantic referee"
+  polar_adaptive_self:
+    description: "POLAR-ReID Unified Single-Config Self-VL + Frozen-phi0 Adaptive Anchor + DirectOneHopPGDU (alias: ours_self_adaptive)"
+  polar_adaptive_siglip2:
+    description: "POLAR-ReID Unified Single-Config SigLIP2-NaFlex + Frozen-phi0 Adaptive Anchor + DirectOneHopPGDU (alias: ours_siglip2_adaptive)"
+  ours_self_a015:
+    description: "Fixed-anchor ablation (a=0.15) without adaptive cohesion gate"
+  ours_self_a035:
+    description: "Fixed-anchor ablation (a=0.35) without adaptive cohesion gate"
+  praise_episodic_offline:
+    description: "Official PRAISE offline episodic query-side protocol (Supplement Table S-IV)"
+  temp_offline:
+    description: "Official TEMP* offline query-side protocol (Supplement Table S-IV)"

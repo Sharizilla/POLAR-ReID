@@ -1,0 +1,2387 @@
+{
+  "timestamp": "2026-12-05 00:58:58",
+  "source_val": {
+    "msmt17": {
+      "mAP": 39.6023690700531,
+      "Rank-1": 66.39505961060127,
+      "Rank-5": 79.85247448323184,
+      "Rank-10": 84.20104640192126,
+      "SC-FPR@5": 27.429453640964063,
+      "SC-share-of-FP@5": 69.56710898412007,
+      "SC-FPR@10": 30.35852131400635,
+      "num_valid_q": 11659
+    },
+    "market1501": {
+      "mAP": 71.8683660030365,
+      "Rank-1": 87.44061757719716,
+      "Rank-5": 96.28859857482186,
+      "Rank-10": 97.92161520190025,
+      "SC-FPR@5": 10.28503562945368,
+      "SC-share-of-FP@5": 53.22679778733866,
+      "SC-FPR@10": 14.076603325415677,
+      "num_valid_q": 3368
+    }
+  },
+  "directions": {
+    "msmt17_to_market1501": {
+      "direction": "MSMT17 -> Market-1501",
+      "target_dataset": "market1501",
+      "backbone": "ResNet-50 BoT (2048-D Pure CNN)",
+      "elapsed_sec": 375.2,
+      "streaming_experiments": {
+        "source_only_lr0": {
+          "tag": "source_only_lr0",
+          "trainable_params": 0,
+          "elapsed_sec": 32.74,
+          "pgdu_fit_ms_per_step": 21.221,
+          "pgdu_applyQ_ms_per_step": 2.626,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 26.82,
+                "Rank-1": 53.38,
+                "Rank-5": 69.42,
+                "Rank-10": 76.31,
+                "SC-FPR@5": 39.16,
+                "SC-share-of-FP@5": 65.94,
+                "NQR-AUROC": 89.45,
+                "NQR@EER": 81.92,
+                "NQR@SrcThr": 81.92,
+                "eer_thresh": 0.46118,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.82,
+                "Rank-1": 53.38,
+                "Rank-5": 69.42,
+                "Rank-10": 76.31,
+                "SC-FPR@5": 39.16,
+                "SC-share-of-FP@5": 65.94,
+                "NQR-AUROC": 89.45,
+                "NQR@EER": 81.92,
+                "NQR@SrcThr": 81.92,
+                "eer_thresh": 0.46118,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 26.82,
+                "Rank-1": 53.38,
+                "Rank-5": 69.42,
+                "Rank-10": 76.31,
+                "SC-FPR@5": 39.16,
+                "SC-share-of-FP@5": 65.94,
+                "NQR-AUROC": 89.45,
+                "NQR@EER": 81.92,
+                "NQR@SrcThr": 81.92,
+                "eer_thresh": 0.46118,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 0.0
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 26.03,
+                "Rank-1": 49.41,
+                "Rank-5": 66.27,
+                "Rank-10": 72.65,
+                "SC-FPR@5": 40.27,
+                "SC-share-of-FP@5": 65.53,
+                "NQR-AUROC": 89.98,
+                "NQR@EER": 82.17,
+                "NQR@SrcThr": 82.17,
+                "eer_thresh": 3.625,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.03,
+                "Rank-1": 49.41,
+                "Rank-5": 66.27,
+                "Rank-10": 72.65,
+                "SC-FPR@5": 40.27,
+                "SC-share-of-FP@5": 65.53,
+                "NQR-AUROC": 89.98,
+                "NQR@EER": 82.17,
+                "NQR@SrcThr": 82.17,
+                "eer_thresh": 3.625,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 26.03,
+                "Rank-1": 49.41,
+                "Rank-5": 66.27,
+                "Rank-10": 72.65,
+                "SC-FPR@5": 40.27,
+                "SC-share-of-FP@5": 65.53,
+                "NQR-AUROC": 89.98,
+                "NQR@EER": 82.17,
+                "NQR@SrcThr": 82.17,
+                "eer_thresh": 3.625,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 0.0
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 26.82,
+            "Rank-1": 53.38,
+            "Rank-5": 69.42,
+            "Rank-10": 76.31,
+            "SC-FPR@5": 39.16,
+            "SC-share-of-FP@5": 65.94,
+            "NQR-AUROC": 89.45,
+            "NQR@EER": 81.92,
+            "NQR@SrcThr": 81.92,
+            "eer_thresh": 0.46118,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.45,
+              "Rank-10": 76.31,
+              "SC-FPR@5": 39.15,
+              "SC-share-of-FP@5": 65.92,
+              "NQR-AUROC": 89.45,
+              "NQR@EER": 81.92,
+              "NQR@SrcThr": 81.92,
+              "eer_thresh": 0.46118,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.45,
+              "Rank-10": 76.31,
+              "SC-FPR@5": 39.15,
+              "SC-share-of-FP@5": 65.92,
+              "NQR-AUROC": 89.45,
+              "NQR@EER": 81.92,
+              "NQR@SrcThr": 81.92,
+              "eer_thresh": 0.46118,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.45,
+              "Rank-10": 76.31,
+              "SC-FPR@5": 39.15,
+              "SC-share-of-FP@5": 65.92,
+              "NQR-AUROC": 89.45,
+              "NQR@EER": 81.92,
+              "NQR@SrcThr": 81.92,
+              "eer_thresh": 0.46118,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 25.57,
+              "Rank-1": 49.44,
+              "Rank-5": 65.08,
+              "Rank-10": 72.09,
+              "SC-FPR@5": 39.23,
+              "SC-share-of-FP@5": 63.65,
+              "NQR-AUROC": 90.98,
+              "NQR@EER": 83.74,
+              "NQR@SrcThr": 83.74,
+              "eer_thresh": 0.4209,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.45,
+              "Rank-10": 76.31,
+              "SC-FPR@5": 39.15,
+              "SC-share-of-FP@5": 65.92,
+              "NQR-AUROC": 89.45,
+              "NQR@EER": 81.92,
+              "NQR@SrcThr": 81.92,
+              "eer_thresh": 0.46118,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 0.0,
+            "drr_pgdu_pct": 0.0,
+            "cos_align_nocomp": 1.0,
+            "cos_align_pgdu": 1.0
+          },
+          "cam_0_eos": {
+            "mAP": 41.78,
+            "Rank-1": 46.88,
+            "n_gallery": 3156
+          }
+        },
+        "temp_stream_native_bn": {
+          "tag": "temp_stream_native_bn",
+          "trainable_params": 53120,
+          "elapsed_sec": 49.92,
+          "protocol_A_causal": {
+            "no_comp_raw": {
+              "mAP": 25.65,
+              "Rank-1": 53.74,
+              "Rank-5": 71.29,
+              "Rank-10": 77.91,
+              "SC-FPR@5": 34.22,
+              "SC-share-of-FP@5": 57.74,
+              "NQR-AUROC": 88.55,
+              "NQR@EER": 81.09,
+              "NQR@SrcThr": 91.17,
+              "eer_thresh": 0.41528,
+              "num_valid_q": 3368
+            },
+            "no_comp_zcal": {
+              "mAP": 24.72,
+              "Rank-1": 47.57,
+              "Rank-5": 64.85,
+              "Rank-10": 71.67,
+              "SC-FPR@5": 38.16,
+              "SC-share-of-FP@5": 60.9,
+              "NQR-AUROC": 90.83,
+              "NQR@EER": 82.88,
+              "NQR@SrcThr": 79.31,
+              "eer_thresh": 3.79102,
+              "num_valid_q": 3368
+            },
+            "oracle_zcal": {
+              "mAP": 26.5,
+              "Rank-1": 49.23,
+              "Rank-5": 65.88,
+              "Rank-10": 73.34,
+              "SC-FPR@5": 36.03,
+              "SC-share-of-FP@5": 59.1,
+              "NQR-AUROC": 87.87,
+              "NQR@EER": 80.06,
+              "NQR@SrcThr": 67.83,
+              "eer_thresh": 4.01562,
+              "num_valid_q": 3368
+            }
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 30.54,
+              "Rank-1": 57.45,
+              "Rank-5": 72.54,
+              "Rank-10": 78.27,
+              "SC-FPR@5": 33.68,
+              "SC-share-of-FP@5": 60.9,
+              "NQR-AUROC": 79.27,
+              "NQR@EER": 72.16,
+              "NQR@SrcThr": 68.83,
+              "eer_thresh": 0.47363,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 27.75,
+              "Rank-1": 55.73,
+              "Rank-5": 72.3,
+              "Rank-10": 78.92,
+              "SC-FPR@5": 33.34,
+              "SC-share-of-FP@5": 58.44,
+              "NQR-AUROC": 91.38,
+              "NQR@EER": 84.56,
+              "NQR@SrcThr": 95.1,
+              "eer_thresh": 0.36963,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 2.79
+          },
+          "cam_0_eos": {
+            "mAP": 43.89,
+            "Rank-1": 47.61,
+            "n_gallery": 3156
+          }
+        },
+        "pure_visual": {
+          "tag": "pure_visual",
+          "trainable_params": 229376,
+          "elapsed_sec": 77.76,
+          "pgdu_fit_ms_per_step": 20.661,
+          "pgdu_applyQ_ms_per_step": 1.713,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 27.02,
+                "Rank-1": 54.36,
+                "Rank-5": 69.71,
+                "Rank-10": 76.81,
+                "SC-FPR@5": 38.62,
+                "SC-share-of-FP@5": 65.52,
+                "NQR-AUROC": 89.84,
+                "NQR@EER": 82.31,
+                "NQR@SrcThr": 84.99,
+                "eer_thresh": 0.45239,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 27.3,
+                "Rank-1": 54.42,
+                "Rank-5": 70.04,
+                "Rank-10": 76.75,
+                "SC-FPR@5": 38.84,
+                "SC-share-of-FP@5": 66.06,
+                "NQR-AUROC": 89.76,
+                "NQR@EER": 82.27,
+                "NQR@SrcThr": 85.2,
+                "eer_thresh": 0.45093,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 27.63,
+                "Rank-1": 55.05,
+                "Rank-5": 70.69,
+                "Rank-10": 77.02,
+                "SC-FPR@5": 38.52,
+                "SC-share-of-FP@5": 66.13,
+                "NQR-AUROC": 89.98,
+                "NQR@EER": 82.56,
+                "NQR@SrcThr": 85.53,
+                "eer_thresh": 0.44995,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 45.9
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 26.3,
+                "Rank-1": 50.18,
+                "Rank-5": 66.57,
+                "Rank-10": 73.16,
+                "SC-FPR@5": 39.7,
+                "SC-share-of-FP@5": 65.02,
+                "NQR-AUROC": 90.24,
+                "NQR@EER": 82.52,
+                "NQR@SrcThr": 81.42,
+                "eer_thresh": 3.66406,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.62,
+                "Rank-1": 50.39,
+                "Rank-5": 66.72,
+                "Rank-10": 73.37,
+                "SC-FPR@5": 39.54,
+                "SC-share-of-FP@5": 65.23,
+                "NQR-AUROC": 90.09,
+                "NQR@EER": 82.34,
+                "NQR@SrcThr": 79.74,
+                "eer_thresh": 3.69727,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 27.03,
+                "Rank-1": 51.25,
+                "Rank-5": 67.19,
+                "Rank-10": 73.69,
+                "SC-FPR@5": 39.07,
+                "SC-share-of-FP@5": 64.95,
+                "NQR-AUROC": 90.23,
+                "NQR@EER": 82.49,
+                "NQR@SrcThr": 79.56,
+                "eer_thresh": 3.72266,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 43.84
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 27.43,
+            "Rank-1": 54.48,
+            "Rank-5": 69.92,
+            "Rank-10": 76.63,
+            "SC-FPR@5": 38.81,
+            "SC-share-of-FP@5": 65.98,
+            "NQR-AUROC": 89.76,
+            "NQR@EER": 82.06,
+            "NQR@SrcThr": 85.67,
+            "eer_thresh": 0.44897,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 27.84,
+              "Rank-1": 55.02,
+              "Rank-5": 70.69,
+              "Rank-10": 77.08,
+              "SC-FPR@5": 38.32,
+              "SC-share-of-FP@5": 65.63,
+              "NQR-AUROC": 89.94,
+              "NQR@EER": 82.34,
+              "NQR@SrcThr": 86.85,
+              "eer_thresh": 0.44604,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 26.91,
+              "Rank-1": 53.71,
+              "Rank-5": 69.33,
+              "Rank-10": 76.66,
+              "SC-FPR@5": 38.83,
+              "SC-share-of-FP@5": 65.4,
+              "NQR-AUROC": 89.86,
+              "NQR@EER": 82.2,
+              "NQR@SrcThr": 85.42,
+              "eer_thresh": 0.4502,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 27.35,
+              "Rank-1": 54.39,
+              "Rank-5": 69.66,
+              "Rank-10": 76.63,
+              "SC-FPR@5": 39.02,
+              "SC-share-of-FP@5": 66.15,
+              "NQR-AUROC": 89.77,
+              "NQR@EER": 82.17,
+              "NQR@SrcThr": 86.13,
+              "eer_thresh": 0.44751,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 26.18,
+              "Rank-1": 50.06,
+              "Rank-5": 65.88,
+              "Rank-10": 72.39,
+              "SC-FPR@5": 38.87,
+              "SC-share-of-FP@5": 63.82,
+              "NQR-AUROC": 91.26,
+              "NQR@EER": 84.06,
+              "NQR@SrcThr": 94.1,
+              "eer_thresh": 0.4082,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 26.93,
+              "Rank-1": 53.68,
+              "Rank-5": 69.36,
+              "Rank-10": 76.69,
+              "SC-FPR@5": 38.84,
+              "SC-share-of-FP@5": 65.41,
+              "NQR-AUROC": 89.85,
+              "NQR@EER": 82.17,
+              "NQR@SrcThr": 85.42,
+              "eer_thresh": 0.44995,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 0.93,
+            "drr_pgdu_pct": 47.31,
+            "cos_align_nocomp": 0.99773,
+            "cos_align_pgdu": 0.99902
+          },
+          "cam_0_eos": {
+            "mAP": 42.83,
+            "Rank-1": 47.98,
+            "n_gallery": 3156
+          }
+        },
+        "polar_reid_siglip2_a015": {
+          "tag": "polar_reid_siglip2_a015",
+          "trainable_params": 229376,
+          "elapsed_sec": 80.14,
+          "pgdu_fit_ms_per_step": 20.578,
+          "pgdu_applyQ_ms_per_step": 2.64,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 27.29,
+                "Rank-1": 54.63,
+                "Rank-5": 70.52,
+                "Rank-10": 77.08,
+                "SC-FPR@5": 38.32,
+                "SC-share-of-FP@5": 65.43,
+                "NQR-AUROC": 90.14,
+                "NQR@EER": 82.7,
+                "NQR@SrcThr": 86.78,
+                "eer_thresh": 0.44702,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 27.58,
+                "Rank-1": 54.45,
+                "Rank-5": 70.61,
+                "Rank-10": 77.05,
+                "SC-FPR@5": 38.66,
+                "SC-share-of-FP@5": 66.16,
+                "NQR-AUROC": 90.03,
+                "NQR@EER": 82.59,
+                "NQR@SrcThr": 86.85,
+                "eer_thresh": 0.44629,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 28.13,
+                "Rank-1": 55.58,
+                "Rank-5": 71.2,
+                "Rank-10": 77.67,
+                "SC-FPR@5": 38.05,
+                "SC-share-of-FP@5": 65.86,
+                "NQR-AUROC": 90.38,
+                "NQR@EER": 83.02,
+                "NQR@SrcThr": 87.63,
+                "eer_thresh": 0.44409,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 34.52
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 26.65,
+                "Rank-1": 50.98,
+                "Rank-5": 67.04,
+                "Rank-10": 73.69,
+                "SC-FPR@5": 39.16,
+                "SC-share-of-FP@5": 64.65,
+                "NQR-AUROC": 90.38,
+                "NQR@EER": 82.84,
+                "NQR@SrcThr": 80.95,
+                "eer_thresh": 3.67773,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 27.1,
+                "Rank-1": 51.19,
+                "Rank-5": 67.46,
+                "Rank-10": 74.17,
+                "SC-FPR@5": 39.1,
+                "SC-share-of-FP@5": 65.03,
+                "NQR-AUROC": 90.18,
+                "NQR@EER": 82.49,
+                "NQR@SrcThr": 78.84,
+                "eer_thresh": 3.73438,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 27.73,
+                "Rank-1": 51.99,
+                "Rank-5": 68.41,
+                "Rank-10": 74.5,
+                "SC-FPR@5": 38.02,
+                "SC-share-of-FP@5": 64.19,
+                "NQR-AUROC": 90.41,
+                "NQR@EER": 82.7,
+                "NQR@SrcThr": 78.45,
+                "eer_thresh": 3.76562,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 41.67
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 27.83,
+            "Rank-1": 55.23,
+            "Rank-5": 70.64,
+            "Rank-10": 77.02,
+            "SC-FPR@5": 38.44,
+            "SC-share-of-FP@5": 65.85,
+            "NQR-AUROC": 89.97,
+            "NQR@EER": 82.27,
+            "NQR@SrcThr": 87.31,
+            "eer_thresh": 0.44409,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 28.39,
+              "Rank-1": 55.73,
+              "Rank-5": 71.44,
+              "Rank-10": 77.73,
+              "SC-FPR@5": 37.61,
+              "SC-share-of-FP@5": 65.36,
+              "NQR-AUROC": 90.06,
+              "NQR@EER": 82.56,
+              "NQR@SrcThr": 87.96,
+              "eer_thresh": 0.44141,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 27.11,
+              "Rank-1": 54.1,
+              "Rank-5": 69.27,
+              "Rank-10": 76.75,
+              "SC-FPR@5": 38.69,
+              "SC-share-of-FP@5": 65.35,
+              "NQR-AUROC": 89.87,
+              "NQR@EER": 82.24,
+              "NQR@SrcThr": 86.88,
+              "eer_thresh": 0.44629,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 27.67,
+              "Rank-1": 54.72,
+              "Rank-5": 70.1,
+              "Rank-10": 76.72,
+              "SC-FPR@5": 38.68,
+              "SC-share-of-FP@5": 65.96,
+              "NQR-AUROC": 89.79,
+              "NQR@EER": 82.17,
+              "NQR@SrcThr": 87.17,
+              "eer_thresh": 0.44385,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 26.5,
+              "Rank-1": 50.56,
+              "Rank-5": 66.3,
+              "Rank-10": 72.71,
+              "SC-FPR@5": 38.68,
+              "SC-share-of-FP@5": 63.93,
+              "NQR-AUROC": 91.34,
+              "NQR@EER": 84.17,
+              "NQR@SrcThr": 94.42,
+              "eer_thresh": 0.40356,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 27.14,
+              "Rank-1": 54.1,
+              "Rank-5": 69.36,
+              "Rank-10": 76.84,
+              "SC-FPR@5": 38.68,
+              "SC-share-of-FP@5": 65.36,
+              "NQR-AUROC": 89.86,
+              "NQR@EER": 82.09,
+              "NQR@SrcThr": 86.88,
+              "eer_thresh": 0.44604,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 1.28,
+            "drr_pgdu_pct": 43.75,
+            "cos_align_nocomp": 0.99583,
+            "cos_align_pgdu": 0.99819
+          },
+          "cam_0_eos": {
+            "mAP": 43.31,
+            "Rank-1": 48.51,
+            "n_gallery": 3156
+          }
+        },
+        "polar_reid_siglip2_a035": {
+          "tag": "polar_reid_siglip2_a035",
+          "trainable_params": 229376,
+          "elapsed_sec": 80.25,
+          "pgdu_fit_ms_per_step": 20.575,
+          "pgdu_applyQ_ms_per_step": 2.64,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 26.92,
+                "Rank-1": 53.62,
+                "Rank-5": 69.51,
+                "Rank-10": 76.43,
+                "SC-FPR@5": 39.02,
+                "SC-share-of-FP@5": 65.84,
+                "NQR-AUROC": 89.54,
+                "NQR@EER": 81.88,
+                "NQR@SrcThr": 82.31,
+                "eer_thresh": 0.45996,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.95,
+                "Rank-1": 53.68,
+                "Rank-5": 69.42,
+                "Rank-10": 76.37,
+                "SC-FPR@5": 39.15,
+                "SC-share-of-FP@5": 66.04,
+                "NQR-AUROC": 89.54,
+                "NQR@EER": 81.88,
+                "NQR@SrcThr": 82.45,
+                "eer_thresh": 0.45972,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 27.0,
+                "Rank-1": 53.74,
+                "Rank-5": 69.51,
+                "Rank-10": 76.48,
+                "SC-FPR@5": 39.03,
+                "SC-share-of-FP@5": 65.94,
+                "NQR-AUROC": 89.58,
+                "NQR@EER": 81.99,
+                "NQR@SrcThr": 82.56,
+                "eer_thresh": 0.45972,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 37.5
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 26.12,
+                "Rank-1": 49.61,
+                "Rank-5": 66.39,
+                "Rank-10": 72.68,
+                "SC-FPR@5": 40.09,
+                "SC-share-of-FP@5": 65.35,
+                "NQR-AUROC": 90.02,
+                "NQR@EER": 82.38,
+                "NQR@SrcThr": 82.13,
+                "eer_thresh": 3.62891,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.16,
+                "Rank-1": 49.67,
+                "Rank-5": 66.48,
+                "Rank-10": 72.62,
+                "SC-FPR@5": 40.07,
+                "SC-share-of-FP@5": 65.37,
+                "NQR-AUROC": 90.01,
+                "NQR@EER": 82.27,
+                "NQR@SrcThr": 81.88,
+                "eer_thresh": 3.63281,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 26.24,
+                "Rank-1": 49.82,
+                "Rank-5": 66.54,
+                "Rank-10": 72.71,
+                "SC-FPR@5": 39.95,
+                "SC-share-of-FP@5": 65.25,
+                "NQR-AUROC": 90.04,
+                "NQR@EER": 82.38,
+                "NQR@SrcThr": 81.95,
+                "eer_thresh": 3.63672,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 33.33
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 26.93,
+            "Rank-1": 53.62,
+            "Rank-5": 69.54,
+            "Rank-10": 76.4,
+            "SC-FPR@5": 39.1,
+            "SC-share-of-FP@5": 65.98,
+            "NQR-AUROC": 89.52,
+            "NQR@EER": 81.92,
+            "NQR@SrcThr": 82.31,
+            "eer_thresh": 0.45996,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 26.89,
+              "Rank-1": 53.53,
+              "Rank-5": 69.36,
+              "Rank-10": 76.43,
+              "SC-FPR@5": 39.12,
+              "SC-share-of-FP@5": 65.91,
+              "NQR-AUROC": 89.46,
+              "NQR@EER": 81.88,
+              "NQR@SrcThr": 82.2,
+              "eer_thresh": 0.46021,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.51,
+              "Rank-10": 76.34,
+              "SC-FPR@5": 39.11,
+              "SC-share-of-FP@5": 65.87,
+              "NQR-AUROC": 89.46,
+              "NQR@EER": 81.77,
+              "NQR@SrcThr": 82.13,
+              "eer_thresh": 0.46045,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 26.86,
+              "Rank-1": 53.44,
+              "Rank-5": 69.45,
+              "Rank-10": 76.34,
+              "SC-FPR@5": 39.12,
+              "SC-share-of-FP@5": 65.9,
+              "NQR-AUROC": 89.46,
+              "NQR@EER": 81.84,
+              "NQR@SrcThr": 82.2,
+              "eer_thresh": 0.46021,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 25.64,
+              "Rank-1": 49.55,
+              "Rank-5": 65.23,
+              "Rank-10": 72.12,
+              "SC-FPR@5": 39.23,
+              "SC-share-of-FP@5": 63.8,
+              "NQR-AUROC": 90.99,
+              "NQR@EER": 83.77,
+              "NQR@SrcThr": 92.82,
+              "eer_thresh": 0.41992,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 26.82,
+              "Rank-1": 53.38,
+              "Rank-5": 69.51,
+              "Rank-10": 76.34,
+              "SC-FPR@5": 39.1,
+              "SC-share-of-FP@5": 65.86,
+              "NQR-AUROC": 89.46,
+              "NQR@EER": 81.77,
+              "NQR@SrcThr": 82.13,
+              "eer_thresh": 0.46045,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 0.07,
+            "drr_pgdu_pct": 57.14,
+            "cos_align_nocomp": 0.99997,
+            "cos_align_pgdu": 0.99998
+          },
+          "cam_0_eos": {
+            "mAP": 41.84,
+            "Rank-1": 46.84,
+            "n_gallery": 3156
+          }
+        },
+        "pure_visual_cnnlr": {
+          "tag": "pure_visual_cnnlr",
+          "trainable_params": 229376,
+          "elapsed_sec": 78.96,
+          "pgdu_fit_ms_per_step": 20.686,
+          "pgdu_applyQ_ms_per_step": 1.718,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 21.85,
+                "Rank-1": 45.87,
+                "Rank-5": 63.54,
+                "Rank-10": 70.96,
+                "SC-FPR@5": 34.74,
+                "SC-share-of-FP@5": 53.02,
+                "NQR-AUROC": 86.68,
+                "NQR@EER": 78.84,
+                "NQR@SrcThr": 95.57,
+                "eer_thresh": 0.36572,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 25.49,
+                "Rank-1": 50.27,
+                "Rank-5": 67.34,
+                "Rank-10": 73.81,
+                "SC-FPR@5": 37.7,
+                "SC-share-of-FP@5": 61.58,
+                "NQR-AUROC": 88.88,
+                "NQR@EER": 81.45,
+                "NQR@SrcThr": 93.32,
+                "eer_thresh": 0.39575,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 15.41,
+                "Rank-1": 32.42,
+                "Rank-5": 48.01,
+                "Rank-10": 55.14,
+                "SC-FPR@5": 31.63,
+                "SC-share-of-FP@5": 41.7,
+                "NQR-AUROC": 78.56,
+                "NQR@EER": 71.8,
+                "NQR@SrcThr": 87.71,
+                "eer_thresh": 0.39136,
+                "num_valid_q": 3368
+              },
+              "drr_pct": -56.52
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 23.93,
+                "Rank-1": 46.97,
+                "Rank-5": 64.82,
+                "Rank-10": 72.06,
+                "SC-FPR@5": 36.44,
+                "SC-share-of-FP@5": 56.99,
+                "NQR-AUROC": 88.68,
+                "NQR@EER": 81.38,
+                "NQR@SrcThr": 74.66,
+                "eer_thresh": 3.88086,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 26.56,
+                "Rank-1": 49.29,
+                "Rank-5": 66.72,
+                "Rank-10": 74.02,
+                "SC-FPR@5": 37.77,
+                "SC-share-of-FP@5": 62.15,
+                "NQR-AUROC": 88.75,
+                "NQR@EER": 80.84,
+                "NQR@SrcThr": 66.58,
+                "eer_thresh": 4.07812,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 23.76,
+                "Rank-1": 45.81,
+                "Rank-5": 63.72,
+                "Rank-10": 71.11,
+                "SC-FPR@5": 28.82,
+                "SC-share-of-FP@5": 44.63,
+                "NQR-AUROC": 84.4,
+                "NQR@EER": 76.66,
+                "NQR@SrcThr": 62.83,
+                "eer_thresh": 4.09375,
+                "num_valid_q": 3368
+              },
+              "drr_pct": -1547.06
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 27.12,
+            "Rank-1": 52.82,
+            "Rank-5": 69.54,
+            "Rank-10": 76.07,
+            "SC-FPR@5": 38.31,
+            "SC-share-of-FP@5": 64.44,
+            "NQR-AUROC": 88.63,
+            "NQR@EER": 81.06,
+            "NQR@SrcThr": 93.67,
+            "eer_thresh": 0.3877,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 30.65,
+              "Rank-1": 59.2,
+              "Rank-5": 75.0,
+              "Rank-10": 79.75,
+              "SC-FPR@5": 29.81,
+              "SC-share-of-FP@5": 54.71,
+              "NQR-AUROC": 89.21,
+              "NQR@EER": 82.42,
+              "NQR@SrcThr": 80.52,
+              "eer_thresh": 0.46729,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 28.2,
+              "Rank-1": 56.29,
+              "Rank-5": 73.07,
+              "Rank-10": 79.54,
+              "SC-FPR@5": 31.76,
+              "SC-share-of-FP@5": 55.9,
+              "NQR-AUROC": 88.35,
+              "NQR@EER": 81.09,
+              "NQR@SrcThr": 95.96,
+              "eer_thresh": 0.34326,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 30.2,
+              "Rank-1": 58.46,
+              "Rank-5": 74.52,
+              "Rank-10": 80.43,
+              "SC-FPR@5": 32.1,
+              "SC-share-of-FP@5": 58.22,
+              "NQR-AUROC": 87.84,
+              "NQR@EER": 80.84,
+              "NQR@SrcThr": 94.21,
+              "eer_thresh": 0.3689,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 29.17,
+              "Rank-1": 55.49,
+              "Rank-5": 71.35,
+              "Rank-10": 77.17,
+              "SC-FPR@5": 33.75,
+              "SC-share-of-FP@5": 59.34,
+              "NQR-AUROC": 89.38,
+              "NQR@EER": 82.2,
+              "NQR@SrcThr": 95.57,
+              "eer_thresh": 0.35669,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 28.28,
+              "Rank-1": 56.35,
+              "Rank-5": 73.25,
+              "Rank-10": 79.54,
+              "SC-FPR@5": 31.6,
+              "SC-share-of-FP@5": 55.72,
+              "NQR-AUROC": 87.99,
+              "NQR@EER": 81.38,
+              "NQR@SrcThr": 94.64,
+              "eer_thresh": 0.35913,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 2.45,
+            "drr_pgdu_pct": 81.63,
+            "cos_align_nocomp": 0.80562,
+            "cos_align_pgdu": 0.85332
+          },
+          "cam_0_eos": {
+            "mAP": 41.57,
+            "Rank-1": 45.08,
+            "n_gallery": 3156
+          }
+        },
+        "polar_reid_siglip2_cnnlr": {
+          "tag": "polar_reid_siglip2_cnnlr",
+          "trainable_params": 229376,
+          "elapsed_sec": 81.61,
+          "pgdu_fit_ms_per_step": 20.62,
+          "pgdu_applyQ_ms_per_step": 2.646,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 22.59,
+                "Rank-1": 46.53,
+                "Rank-5": 64.64,
+                "Rank-10": 71.97,
+                "SC-FPR@5": 30.48,
+                "SC-share-of-FP@5": 47.45,
+                "NQR-AUROC": 86.47,
+                "NQR@EER": 78.56,
+                "NQR@SrcThr": 95.53,
+                "eer_thresh": 0.36011,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 27.15,
+                "Rank-1": 51.9,
+                "Rank-5": 68.94,
+                "Rank-10": 75.74,
+                "SC-FPR@5": 35.86,
+                "SC-share-of-FP@5": 60.3,
+                "NQR-AUROC": 89.18,
+                "NQR@EER": 81.45,
+                "NQR@SrcThr": 93.6,
+                "eer_thresh": 0.39258,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 19.24,
+                "Rank-1": 41.0,
+                "Rank-5": 59.74,
+                "Rank-10": 67.79,
+                "SC-FPR@5": 31.07,
+                "SC-share-of-FP@5": 44.52,
+                "NQR-AUROC": 81.74,
+                "NQR@EER": 73.77,
+                "NQR@SrcThr": 89.28,
+                "eer_thresh": 0.38672,
+                "num_valid_q": 3368
+              },
+              "drr_pct": -136.12
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 26.13,
+                "Rank-1": 50.15,
+                "Rank-5": 68.71,
+                "Rank-10": 75.24,
+                "SC-FPR@5": 33.57,
+                "SC-share-of-FP@5": 55.0,
+                "NQR-AUROC": 90.09,
+                "NQR@EER": 82.67,
+                "NQR@SrcThr": 77.27,
+                "eer_thresh": 3.84961,
+                "num_valid_q": 3368
+              },
+              "pgdu": {
+                "mAP": 28.54,
+                "Rank-1": 52.02,
+                "Rank-5": 69.74,
+                "Rank-10": 76.28,
+                "SC-FPR@5": 36.28,
+                "SC-share-of-FP@5": 61.96,
+                "NQR-AUROC": 89.76,
+                "NQR@EER": 81.74,
+                "NQR@SrcThr": 68.01,
+                "eer_thresh": 4.09375,
+                "num_valid_q": 3368
+              },
+              "oracle": {
+                "mAP": 27.16,
+                "Rank-1": 51.51,
+                "Rank-5": 69.8,
+                "Rank-10": 77.17,
+                "SC-FPR@5": 28.18,
+                "SC-share-of-FP@5": 46.99,
+                "NQR-AUROC": 87.24,
+                "NQR@EER": 79.09,
+                "NQR@SrcThr": 64.4,
+                "eer_thresh": 4.14453,
+                "num_valid_q": 3368
+              },
+              "drr_pct": 233.98
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 28.69,
+            "Rank-1": 54.31,
+            "Rank-5": 70.81,
+            "Rank-10": 76.99,
+            "SC-FPR@5": 36.45,
+            "SC-share-of-FP@5": 63.14,
+            "NQR-AUROC": 88.8,
+            "NQR@EER": 80.95,
+            "NQR@SrcThr": 94.25,
+            "eer_thresh": 0.38428,
+            "num_valid_q": 3368
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 33.13,
+              "Rank-1": 61.49,
+              "Rank-5": 76.78,
+              "Rank-10": 82.36,
+              "SC-FPR@5": 30.27,
+              "SC-share-of-FP@5": 58.02,
+              "NQR-AUROC": 90.43,
+              "NQR@EER": 83.06,
+              "NQR@SrcThr": 87.49,
+              "eer_thresh": 0.43872,
+              "num_valid_q": 3368
+            },
+            "no_comp": {
+              "mAP": 28.94,
+              "Rank-1": 56.95,
+              "Rank-5": 73.07,
+              "Rank-10": 79.9,
+              "SC-FPR@5": 33.75,
+              "SC-share-of-FP@5": 59.94,
+              "NQR-AUROC": 90.53,
+              "NQR@EER": 83.49,
+              "NQR@SrcThr": 95.14,
+              "eer_thresh": 0.38062,
+              "num_valid_q": 3368
+            },
+            "pgdu": {
+              "mAP": 31.39,
+              "Rank-1": 59.2,
+              "Rank-5": 75.39,
+              "Rank-10": 80.55,
+              "SC-FPR@5": 33.14,
+              "SC-share-of-FP@5": 61.2,
+              "NQR-AUROC": 89.17,
+              "NQR@EER": 81.31,
+              "NQR@SrcThr": 94.5,
+              "eer_thresh": 0.38574,
+              "num_valid_q": 3368
+            },
+            "unpaired_mean": {
+              "mAP": 30.14,
+              "Rank-1": 55.2,
+              "Rank-5": 70.93,
+              "Rank-10": 76.66,
+              "SC-FPR@5": 34.42,
+              "SC-share-of-FP@5": 61.07,
+              "NQR-AUROC": 90.89,
+              "NQR@EER": 83.77,
+              "NQR@SrcThr": 96.85,
+              "eer_thresh": 0.35498,
+              "num_valid_q": 3368
+            },
+            "stride_fifo64": {
+              "mAP": 29.03,
+              "Rank-1": 57.07,
+              "Rank-5": 73.16,
+              "Rank-10": 80.05,
+              "SC-FPR@5": 33.63,
+              "SC-share-of-FP@5": 59.81,
+              "NQR-AUROC": 90.46,
+              "NQR@EER": 83.31,
+              "NQR@SrcThr": 94.85,
+              "eer_thresh": 0.38428,
+              "num_valid_q": 3368
+            },
+            "drift_gap_mAP": 4.19,
+            "drr_pgdu_pct": 58.47,
+            "cos_align_nocomp": 0.89272,
+            "cos_align_pgdu": 0.91669
+          },
+          "cam_0_eos": {
+            "mAP": 46.17,
+            "Rank-1": 50.14,
+            "n_gallery": 3156
+          }
+        }
+      }
+    },
+    "market1501_to_msmt17": {
+      "direction": "Market-1501 -> MSMT17",
+      "target_dataset": "msmt17",
+      "backbone": "ResNet-50 BoT (2048-D Pure CNN)",
+      "elapsed_sec": 1606.7,
+      "streaming_experiments": {
+        "source_only_lr0": {
+          "tag": "source_only_lr0",
+          "trainable_params": 0,
+          "elapsed_sec": 145.81,
+          "pgdu_fit_ms_per_step": 10.828,
+          "pgdu_applyQ_ms_per_step": 8.784,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.53,
+                "Rank-1": 10.76,
+                "Rank-5": 18.39,
+                "Rank-10": 22.37,
+                "SC-FPR@5": 70.16,
+                "SC-share-of-FP@5": 76.79,
+                "NQR-AUROC": 55.24,
+                "NQR@EER": 53.45,
+                "NQR@SrcThr": 53.45,
+                "eer_thresh": 0.52344,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.53,
+                "Rank-1": 10.77,
+                "Rank-5": 18.42,
+                "Rank-10": 22.39,
+                "SC-FPR@5": 70.15,
+                "SC-share-of-FP@5": 76.79,
+                "NQR-AUROC": 55.24,
+                "NQR@EER": 53.45,
+                "NQR@SrcThr": 53.45,
+                "eer_thresh": 0.52344,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 3.53,
+                "Rank-1": 10.76,
+                "Rank-5": 18.39,
+                "Rank-10": 22.37,
+                "SC-FPR@5": 70.16,
+                "SC-share-of-FP@5": 76.79,
+                "NQR-AUROC": 55.24,
+                "NQR@EER": 53.45,
+                "NQR@SrcThr": 53.45,
+                "eer_thresh": 0.52344,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 0.0
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 3.2,
+                "Rank-1": 9.14,
+                "Rank-5": 16.2,
+                "Rank-10": 20.01,
+                "SC-FPR@5": 55.52,
+                "SC-share-of-FP@5": 60.07,
+                "NQR-AUROC": 61.08,
+                "NQR@EER": 57.73,
+                "NQR@SrcThr": 57.73,
+                "eer_thresh": 3.95898,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.2,
+                "Rank-1": 9.14,
+                "Rank-5": 16.2,
+                "Rank-10": 20.01,
+                "SC-FPR@5": 55.52,
+                "SC-share-of-FP@5": 60.07,
+                "NQR-AUROC": 61.07,
+                "NQR@EER": 57.73,
+                "NQR@SrcThr": 57.73,
+                "eer_thresh": 3.95898,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 3.2,
+                "Rank-1": 9.14,
+                "Rank-5": 16.2,
+                "Rank-10": 20.01,
+                "SC-FPR@5": 55.52,
+                "SC-share-of-FP@5": 60.07,
+                "NQR-AUROC": 61.08,
+                "NQR@EER": 57.73,
+                "NQR@SrcThr": 57.73,
+                "eer_thresh": 3.95898,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 0.0
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 3.53,
+            "Rank-1": 10.76,
+            "Rank-5": 18.41,
+            "Rank-10": 22.36,
+            "SC-FPR@5": 70.17,
+            "SC-share-of-FP@5": 76.8,
+            "NQR-AUROC": 55.24,
+            "NQR@EER": 53.45,
+            "NQR@SrcThr": 53.45,
+            "eer_thresh": 0.52344,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 3.53,
+              "Rank-1": 10.8,
+              "Rank-5": 18.37,
+              "Rank-10": 22.36,
+              "SC-FPR@5": 70.2,
+              "SC-share-of-FP@5": 76.82,
+              "NQR-AUROC": 55.24,
+              "NQR@EER": 53.45,
+              "NQR@SrcThr": 53.45,
+              "eer_thresh": 0.52344,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 3.53,
+              "Rank-1": 10.8,
+              "Rank-5": 18.37,
+              "Rank-10": 22.36,
+              "SC-FPR@5": 70.2,
+              "SC-share-of-FP@5": 76.82,
+              "NQR-AUROC": 55.24,
+              "NQR@EER": 53.45,
+              "NQR@SrcThr": 53.45,
+              "eer_thresh": 0.52344,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 3.53,
+              "Rank-1": 10.8,
+              "Rank-5": 18.37,
+              "Rank-10": 22.36,
+              "SC-FPR@5": 70.2,
+              "SC-share-of-FP@5": 76.82,
+              "NQR-AUROC": 55.24,
+              "NQR@EER": 53.45,
+              "NQR@SrcThr": 53.45,
+              "eer_thresh": 0.52344,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 3.51,
+              "Rank-1": 10.89,
+              "Rank-5": 18.25,
+              "Rank-10": 22.4,
+              "SC-FPR@5": 65.08,
+              "SC-share-of-FP@5": 71.23,
+              "NQR-AUROC": 53.46,
+              "NQR@EER": 52.42,
+              "NQR@SrcThr": 52.42,
+              "eer_thresh": 0.46606,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 3.53,
+              "Rank-1": 10.8,
+              "Rank-5": 18.37,
+              "Rank-10": 22.36,
+              "SC-FPR@5": 70.2,
+              "SC-share-of-FP@5": 76.82,
+              "NQR-AUROC": 55.24,
+              "NQR@EER": 53.45,
+              "NQR@SrcThr": 53.45,
+              "eer_thresh": 0.52344,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 0.0,
+            "drr_pgdu_pct": 0.0,
+            "cos_align_nocomp": 1.0,
+            "cos_align_pgdu": 1.0
+          },
+          "cam_0_eos": {
+            "mAP": 9.03,
+            "Rank-1": 12.38,
+            "n_gallery": 12368
+          }
+        },
+        "temp_stream_native_bn": {
+          "tag": "temp_stream_native_bn",
+          "trainable_params": 53120,
+          "elapsed_sec": 220.2,
+          "protocol_A_causal": {
+            "no_comp_raw": {
+              "mAP": 2.31,
+              "Rank-1": 7.37,
+              "Rank-5": 12.46,
+              "Rank-10": 15.3,
+              "SC-FPR@5": 36.77,
+              "SC-share-of-FP@5": 39.03,
+              "NQR-AUROC": 52.72,
+              "NQR@EER": 51.42,
+              "NQR@SrcThr": 83.54,
+              "eer_thresh": 0.42285,
+              "num_valid_q": 11659
+            },
+            "no_comp_zcal": {
+              "mAP": 2.41,
+              "Rank-1": 6.91,
+              "Rank-5": 13.43,
+              "Rank-10": 17.09,
+              "SC-FPR@5": 38.49,
+              "SC-share-of-FP@5": 40.82,
+              "NQR-AUROC": 56.41,
+              "NQR@EER": 54.9,
+              "NQR@SrcThr": 26.58,
+              "eer_thresh": 4.81641,
+              "num_valid_q": 11659
+            },
+            "oracle_zcal": {
+              "mAP": 1.99,
+              "Rank-1": 5.69,
+              "Rank-5": 10.28,
+              "Rank-10": 13.13,
+              "SC-FPR@5": 34.47,
+              "SC-share-of-FP@5": 36.09,
+              "NQR-AUROC": 55.7,
+              "NQR@EER": 54.54,
+              "NQR@SrcThr": 33.64,
+              "eer_thresh": 4.49609,
+              "num_valid_q": 11659
+            }
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 2.08,
+              "Rank-1": 6.65,
+              "Rank-5": 12.09,
+              "Rank-10": 15.82,
+              "SC-FPR@5": 54.69,
+              "SC-share-of-FP@5": 57.55,
+              "NQR-AUROC": 53.26,
+              "NQR@EER": 52.42,
+              "NQR@SrcThr": 10.8,
+              "eer_thresh": 0.67139,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 1.89,
+              "Rank-1": 6.17,
+              "Rank-5": 11.3,
+              "Rank-10": 14.63,
+              "SC-FPR@5": 39.63,
+              "SC-share-of-FP@5": 41.62,
+              "NQR-AUROC": 51.9,
+              "NQR@EER": 51.28,
+              "NQR@SrcThr": 95.96,
+              "eer_thresh": 0.34961,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 0.19
+          },
+          "cam_0_eos": {
+            "mAP": 5.35,
+            "Rank-1": 7.8,
+            "n_gallery": 12368
+          }
+        },
+        "pure_visual": {
+          "tag": "pure_visual",
+          "trainable_params": 229376,
+          "elapsed_sec": 333.61,
+          "pgdu_fit_ms_per_step": 10.758,
+          "pgdu_applyQ_ms_per_step": 5.698,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.85,
+                "Rank-1": 11.62,
+                "Rank-5": 19.2,
+                "Rank-10": 23.3,
+                "SC-FPR@5": 65.6,
+                "SC-share-of-FP@5": 72.28,
+                "NQR-AUROC": 57.94,
+                "NQR@EER": 55.24,
+                "NQR@SrcThr": 79.84,
+                "eer_thresh": 0.46313,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.98,
+                "Rank-1": 11.72,
+                "Rank-5": 19.43,
+                "Rank-10": 23.85,
+                "SC-FPR@5": 66.72,
+                "SC-share-of-FP@5": 73.7,
+                "NQR-AUROC": 57.81,
+                "NQR@EER": 55.06,
+                "NQR@SrcThr": 77.1,
+                "eer_thresh": 0.46875,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.47,
+                "Rank-1": 13.26,
+                "Rank-5": 21.48,
+                "Rank-10": 25.97,
+                "SC-FPR@5": 63.21,
+                "SC-share-of-FP@5": 70.78,
+                "NQR-AUROC": 58.38,
+                "NQR@EER": 55.54,
+                "NQR@SrcThr": 79.59,
+                "eer_thresh": 0.46533,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 20.97
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 3.79,
+                "Rank-1": 10.79,
+                "Rank-5": 18.08,
+                "Rank-10": 22.69,
+                "SC-FPR@5": 55.91,
+                "SC-share-of-FP@5": 61.32,
+                "NQR-AUROC": 62.52,
+                "NQR@EER": 58.69,
+                "NQR@SrcThr": 49.94,
+                "eer_thresh": 4.16016,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.91,
+                "Rank-1": 11.05,
+                "Rank-5": 18.5,
+                "Rank-10": 22.96,
+                "SC-FPR@5": 57.75,
+                "SC-share-of-FP@5": 63.47,
+                "NQR-AUROC": 62.13,
+                "NQR@EER": 58.47,
+                "NQR@SrcThr": 44.68,
+                "eer_thresh": 4.25,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.49,
+                "Rank-1": 12.87,
+                "Rank-5": 20.8,
+                "Rank-10": 25.4,
+                "SC-FPR@5": 57.29,
+                "SC-share-of-FP@5": 63.94,
+                "NQR-AUROC": 61.76,
+                "NQR@EER": 58.33,
+                "NQR@SrcThr": 37.08,
+                "eer_thresh": 4.41797,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 17.14
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 4.02,
+            "Rank-1": 11.84,
+            "Rank-5": 19.66,
+            "Rank-10": 24.19,
+            "SC-FPR@5": 68.96,
+            "SC-share-of-FP@5": 76.2,
+            "NQR-AUROC": 57.58,
+            "NQR@EER": 55.06,
+            "NQR@SrcThr": 72.68,
+            "eer_thresh": 0.47949,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 4.66,
+              "Rank-1": 13.83,
+              "Rank-5": 22.29,
+              "Rank-10": 26.93,
+              "SC-FPR@5": 67.88,
+              "SC-share-of-FP@5": 76.36,
+              "NQR-AUROC": 57.61,
+              "NQR@EER": 55.29,
+              "NQR@SrcThr": 73.44,
+              "eer_thresh": 0.47754,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 3.82,
+              "Rank-1": 11.72,
+              "Rank-5": 19.28,
+              "Rank-10": 23.37,
+              "SC-FPR@5": 67.19,
+              "SC-share-of-FP@5": 73.93,
+              "NQR-AUROC": 57.54,
+              "NQR@EER": 55.13,
+              "NQR@SrcThr": 74.19,
+              "eer_thresh": 0.47363,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 4.1,
+              "Rank-1": 12.17,
+              "Rank-5": 19.99,
+              "Rank-10": 24.37,
+              "SC-FPR@5": 68.78,
+              "SC-share-of-FP@5": 76.14,
+              "NQR-AUROC": 57.25,
+              "NQR@EER": 54.91,
+              "NQR@SrcThr": 72.82,
+              "eer_thresh": 0.47681,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 4.06,
+              "Rank-1": 12.02,
+              "Rank-5": 20.1,
+              "Rank-10": 24.59,
+              "SC-FPR@5": 63.89,
+              "SC-share-of-FP@5": 70.8,
+              "NQR-AUROC": 55.79,
+              "NQR@EER": 54.11,
+              "NQR@SrcThr": 88.53,
+              "eer_thresh": 0.42188,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 3.85,
+              "Rank-1": 11.77,
+              "Rank-5": 19.28,
+              "Rank-10": 23.39,
+              "SC-FPR@5": 67.19,
+              "SC-share-of-FP@5": 73.96,
+              "NQR-AUROC": 57.54,
+              "NQR@EER": 55.13,
+              "NQR@SrcThr": 74.19,
+              "eer_thresh": 0.47363,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 0.84,
+            "drr_pgdu_pct": 33.33,
+            "cos_align_nocomp": 0.96848,
+            "cos_align_pgdu": 0.98376
+          },
+          "cam_0_eos": {
+            "mAP": 11.57,
+            "Rank-1": 15.3,
+            "n_gallery": 12368
+          }
+        },
+        "polar_reid_siglip2_a015": {
+          "tag": "polar_reid_siglip2_a015",
+          "trainable_params": 229376,
+          "elapsed_sec": 346.0,
+          "pgdu_fit_ms_per_step": 10.767,
+          "pgdu_applyQ_ms_per_step": 8.626,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.94,
+                "Rank-1": 11.69,
+                "Rank-5": 19.32,
+                "Rank-10": 23.36,
+                "SC-FPR@5": 64.02,
+                "SC-share-of-FP@5": 70.68,
+                "NQR-AUROC": 57.92,
+                "NQR@EER": 55.09,
+                "NQR@SrcThr": 84.5,
+                "eer_thresh": 0.44922,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.12,
+                "Rank-1": 12.03,
+                "Rank-5": 19.86,
+                "Rank-10": 24.35,
+                "SC-FPR@5": 65.85,
+                "SC-share-of-FP@5": 73.0,
+                "NQR-AUROC": 58.06,
+                "NQR@EER": 55.28,
+                "NQR@SrcThr": 80.93,
+                "eer_thresh": 0.45898,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.8,
+                "Rank-1": 14.41,
+                "Rank-5": 22.72,
+                "Rank-10": 27.07,
+                "SC-FPR@5": 61.31,
+                "SC-share-of-FP@5": 69.26,
+                "NQR-AUROC": 58.86,
+                "NQR@EER": 55.99,
+                "NQR@SrcThr": 83.76,
+                "eer_thresh": 0.45508,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 20.93
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 4.0,
+                "Rank-1": 11.36,
+                "Rank-5": 19.07,
+                "Rank-10": 23.66,
+                "SC-FPR@5": 55.4,
+                "SC-share-of-FP@5": 61.08,
+                "NQR-AUROC": 62.56,
+                "NQR@EER": 58.69,
+                "NQR@SrcThr": 48.96,
+                "eer_thresh": 4.17969,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.11,
+                "Rank-1": 11.72,
+                "Rank-5": 19.32,
+                "Rank-10": 23.98,
+                "SC-FPR@5": 57.55,
+                "SC-share-of-FP@5": 63.58,
+                "NQR-AUROC": 62.2,
+                "NQR@EER": 58.5,
+                "NQR@SrcThr": 43.33,
+                "eer_thresh": 4.27344,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.89,
+                "Rank-1": 14.07,
+                "Rank-5": 22.49,
+                "Rank-10": 27.33,
+                "SC-FPR@5": 56.65,
+                "SC-share-of-FP@5": 63.88,
+                "NQR-AUROC": 62.04,
+                "NQR@EER": 58.34,
+                "NQR@SrcThr": 35.36,
+                "eer_thresh": 4.44531,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 12.36
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 4.17,
+            "Rank-1": 12.2,
+            "Rank-5": 20.34,
+            "Rank-10": 24.82,
+            "SC-FPR@5": 68.59,
+            "SC-share-of-FP@5": 76.1,
+            "NQR-AUROC": 57.8,
+            "NQR@EER": 55.42,
+            "NQR@SrcThr": 75.52,
+            "eer_thresh": 0.47217,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 4.91,
+              "Rank-1": 14.5,
+              "Rank-5": 23.14,
+              "Rank-10": 27.9,
+              "SC-FPR@5": 67.4,
+              "SC-share-of-FP@5": 76.26,
+              "NQR-AUROC": 58.15,
+              "NQR@EER": 55.78,
+              "NQR@SrcThr": 76.76,
+              "eer_thresh": 0.46997,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 3.88,
+              "Rank-1": 11.84,
+              "Rank-5": 19.47,
+              "Rank-10": 23.71,
+              "SC-FPR@5": 66.6,
+              "SC-share-of-FP@5": 73.4,
+              "NQR-AUROC": 57.96,
+              "NQR@EER": 55.47,
+              "NQR@SrcThr": 78.63,
+              "eer_thresh": 0.46167,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 4.2,
+              "Rank-1": 12.45,
+              "Rank-5": 20.38,
+              "Rank-10": 24.74,
+              "SC-FPR@5": 68.34,
+              "SC-share-of-FP@5": 75.87,
+              "NQR-AUROC": 57.66,
+              "NQR@EER": 55.25,
+              "NQR@SrcThr": 76.08,
+              "eer_thresh": 0.46826,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 4.18,
+              "Rank-1": 12.33,
+              "Rank-5": 20.54,
+              "Rank-10": 25.06,
+              "SC-FPR@5": 63.56,
+              "SC-share-of-FP@5": 70.6,
+              "NQR-AUROC": 56.32,
+              "NQR@EER": 54.52,
+              "NQR@SrcThr": 91.22,
+              "eer_thresh": 0.41284,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 3.92,
+              "Rank-1": 11.89,
+              "Rank-5": 19.49,
+              "Rank-10": 23.72,
+              "SC-FPR@5": 66.59,
+              "SC-share-of-FP@5": 73.42,
+              "NQR-AUROC": 57.96,
+              "NQR@EER": 55.47,
+              "NQR@SrcThr": 78.63,
+              "eer_thresh": 0.46167,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 1.03,
+            "drr_pgdu_pct": 31.07,
+            "cos_align_nocomp": 0.95552,
+            "cos_align_pgdu": 0.97698
+          },
+          "cam_0_eos": {
+            "mAP": 12.08,
+            "Rank-1": 15.88,
+            "n_gallery": 12368
+          }
+        },
+        "polar_reid_siglip2_a035": {
+          "tag": "polar_reid_siglip2_a035",
+          "trainable_params": 229376,
+          "elapsed_sec": 347.55,
+          "pgdu_fit_ms_per_step": 10.787,
+          "pgdu_applyQ_ms_per_step": 8.618,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.74,
+                "Rank-1": 11.28,
+                "Rank-5": 19.0,
+                "Rank-10": 23.17,
+                "SC-FPR@5": 68.58,
+                "SC-share-of-FP@5": 75.39,
+                "NQR-AUROC": 56.99,
+                "NQR@EER": 54.54,
+                "NQR@SrcThr": 64.27,
+                "eer_thresh": 0.50098,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.71,
+                "Rank-1": 11.1,
+                "Rank-5": 18.76,
+                "Rank-10": 23.3,
+                "SC-FPR@5": 68.97,
+                "SC-share-of-FP@5": 75.77,
+                "NQR-AUROC": 56.66,
+                "NQR@EER": 54.29,
+                "NQR@SrcThr": 64.12,
+                "eer_thresh": 0.50049,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 3.93,
+                "Rank-1": 11.84,
+                "Rank-5": 19.66,
+                "Rank-10": 23.88,
+                "SC-FPR@5": 68.18,
+                "SC-share-of-FP@5": 75.33,
+                "NQR-AUROC": 57.07,
+                "NQR@EER": 54.43,
+                "NQR@SrcThr": 65.94,
+                "eer_thresh": 0.49683,
+                "num_valid_q": 11659
+              },
+              "drr_pct": -15.79
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 3.48,
+                "Rank-1": 9.85,
+                "Rank-5": 17.28,
+                "Rank-10": 21.37,
+                "SC-FPR@5": 56.42,
+                "SC-share-of-FP@5": 61.45,
+                "NQR-AUROC": 62.01,
+                "NQR@EER": 58.41,
+                "NQR@SrcThr": 55.94,
+                "eer_thresh": 4.01562,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 3.5,
+                "Rank-1": 10.04,
+                "Rank-5": 17.39,
+                "Rank-10": 21.49,
+                "SC-FPR@5": 56.99,
+                "SC-share-of-FP@5": 62.08,
+                "NQR-AUROC": 61.48,
+                "NQR@EER": 58.06,
+                "NQR@SrcThr": 53.12,
+                "eer_thresh": 4.06641,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 3.79,
+                "Rank-1": 10.91,
+                "Rank-5": 18.54,
+                "Rank-10": 22.72,
+                "SC-FPR@5": 57.83,
+                "SC-share-of-FP@5": 63.5,
+                "NQR-AUROC": 61.33,
+                "NQR@EER": 57.77,
+                "NQR@SrcThr": 49.73,
+                "eer_thresh": 4.13281,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 6.45
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 3.73,
+            "Rank-1": 11.23,
+            "Rank-5": 18.92,
+            "Rank-10": 23.45,
+            "SC-FPR@5": 69.58,
+            "SC-share-of-FP@5": 76.47,
+            "NQR-AUROC": 56.29,
+            "NQR@EER": 54.0,
+            "NQR@SrcThr": 60.81,
+            "eer_thresh": 0.50732,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 3.8,
+              "Rank-1": 11.5,
+              "Rank-5": 19.44,
+              "Rank-10": 23.57,
+              "SC-FPR@5": 70.11,
+              "SC-share-of-FP@5": 77.2,
+              "NQR-AUROC": 56.1,
+              "NQR@EER": 54.05,
+              "NQR@SrcThr": 59.88,
+              "eer_thresh": 0.50879,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 3.6,
+              "Rank-1": 11.01,
+              "Rank-5": 18.59,
+              "Rank-10": 22.63,
+              "SC-FPR@5": 69.49,
+              "SC-share-of-FP@5": 76.13,
+              "NQR-AUROC": 56.02,
+              "NQR@EER": 54.11,
+              "NQR@SrcThr": 58.71,
+              "eer_thresh": 0.51172,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 3.68,
+              "Rank-1": 11.14,
+              "Rank-5": 18.78,
+              "Rank-10": 22.95,
+              "SC-FPR@5": 70.03,
+              "SC-share-of-FP@5": 76.88,
+              "NQR-AUROC": 55.78,
+              "NQR@EER": 53.83,
+              "NQR@SrcThr": 58.83,
+              "eer_thresh": 0.51074,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 3.64,
+              "Rank-1": 11.06,
+              "Rank-5": 18.72,
+              "Rank-10": 22.85,
+              "SC-FPR@5": 64.85,
+              "SC-share-of-FP@5": 71.18,
+              "NQR-AUROC": 54.14,
+              "NQR@EER": 52.96,
+              "NQR@SrcThr": 77.54,
+              "eer_thresh": 0.45459,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 3.61,
+              "Rank-1": 11.02,
+              "Rank-5": 18.59,
+              "Rank-10": 22.63,
+              "SC-FPR@5": 69.49,
+              "SC-share-of-FP@5": 76.14,
+              "NQR-AUROC": 56.02,
+              "NQR@EER": 54.11,
+              "NQR@SrcThr": 58.71,
+              "eer_thresh": 0.51172,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 0.2,
+            "drr_pgdu_pct": 40.0,
+            "cos_align_nocomp": 0.99755,
+            "cos_align_pgdu": 0.99848
+          },
+          "cam_0_eos": {
+            "mAP": 9.75,
+            "Rank-1": 13.23,
+            "n_gallery": 12368
+          }
+        },
+        "pure_visual_cnnlr": {
+          "tag": "pure_visual_cnnlr",
+          "trainable_params": 229376,
+          "elapsed_sec": 343.34,
+          "pgdu_fit_ms_per_step": 10.776,
+          "pgdu_applyQ_ms_per_step": 5.689,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.38,
+                "Rank-1": 10.04,
+                "Rank-5": 15.94,
+                "Rank-10": 19.2,
+                "SC-FPR@5": 49.07,
+                "SC-share-of-FP@5": 53.25,
+                "NQR-AUROC": 53.75,
+                "NQR@EER": 52.25,
+                "NQR@SrcThr": 96.54,
+                "eer_thresh": 0.35815,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.27,
+                "Rank-1": 11.89,
+                "Rank-5": 19.05,
+                "Rank-10": 23.25,
+                "SC-FPR@5": 58.87,
+                "SC-share-of-FP@5": 65.17,
+                "NQR-AUROC": 58.38,
+                "NQR@EER": 55.63,
+                "NQR@SrcThr": 92.72,
+                "eer_thresh": 0.41333,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.0,
+                "Rank-1": 10.61,
+                "Rank-5": 17.85,
+                "Rank-10": 22.4,
+                "SC-FPR@5": 31.7,
+                "SC-share-of-FP@5": 34.69,
+                "NQR-AUROC": 55.33,
+                "NQR@EER": 53.55,
+                "NQR@SrcThr": 90.65,
+                "eer_thresh": 0.4126,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 143.55
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 3.75,
+                "Rank-1": 10.31,
+                "Rank-5": 17.68,
+                "Rank-10": 22.45,
+                "SC-FPR@5": 44.66,
+                "SC-share-of-FP@5": 48.76,
+                "NQR-AUROC": 58.86,
+                "NQR@EER": 56.19,
+                "NQR@SrcThr": 37.19,
+                "eer_thresh": 4.42578,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.38,
+                "Rank-1": 11.67,
+                "Rank-5": 19.16,
+                "Rank-10": 23.71,
+                "SC-FPR@5": 55.45,
+                "SC-share-of-FP@5": 61.36,
+                "NQR-AUROC": 60.84,
+                "NQR@EER": 57.87,
+                "NQR@SrcThr": 31.18,
+                "eer_thresh": 4.51953,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.9,
+                "Rank-1": 13.25,
+                "Rank-5": 22.36,
+                "Rank-10": 27.49,
+                "SC-FPR@5": 37.59,
+                "SC-share-of-FP@5": 42.23,
+                "NQR-AUROC": 57.34,
+                "NQR@EER": 54.98,
+                "NQR@SrcThr": 23.71,
+                "eer_thresh": 4.73047,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 54.78
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 4.32,
+            "Rank-1": 12.01,
+            "Rank-5": 19.38,
+            "Rank-10": 23.6,
+            "SC-FPR@5": 65.23,
+            "SC-share-of-FP@5": 72.33,
+            "NQR-AUROC": 58.04,
+            "NQR@EER": 55.75,
+            "NQR@SrcThr": 87.13,
+            "eer_thresh": 0.43701,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 6.41,
+              "Rank-1": 19.44,
+              "Rank-5": 28.93,
+              "Rank-10": 33.73,
+              "SC-FPR@5": 49.71,
+              "SC-share-of-FP@5": 58.6,
+              "NQR-AUROC": 55.83,
+              "NQR@EER": 53.8,
+              "NQR@SrcThr": 41.42,
+              "eer_thresh": 0.55176,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 4.45,
+              "Rank-1": 13.2,
+              "Rank-5": 21.83,
+              "Rank-10": 26.31,
+              "SC-FPR@5": 55.15,
+              "SC-share-of-FP@5": 61.66,
+              "NQR-AUROC": 56.25,
+              "NQR@EER": 54.24,
+              "NQR@SrcThr": 99.24,
+              "eer_thresh": 0.34058,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 5.43,
+              "Rank-1": 15.62,
+              "Rank-5": 24.64,
+              "Rank-10": 29.44,
+              "SC-FPR@5": 58.05,
+              "SC-share-of-FP@5": 66.44,
+              "NQR-AUROC": 57.18,
+              "NQR@EER": 54.92,
+              "NQR@SrcThr": 95.64,
+              "eer_thresh": 0.40698,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 5.4,
+              "Rank-1": 15.6,
+              "Rank-5": 24.79,
+              "Rank-10": 29.6,
+              "SC-FPR@5": 54.13,
+              "SC-share-of-FP@5": 61.9,
+              "NQR-AUROC": 56.41,
+              "NQR@EER": 54.4,
+              "NQR@SrcThr": 99.47,
+              "eer_thresh": 0.35767,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 4.49,
+              "Rank-1": 13.29,
+              "Rank-5": 21.88,
+              "Rank-10": 26.35,
+              "SC-FPR@5": 55.1,
+              "SC-share-of-FP@5": 61.65,
+              "NQR-AUROC": 56.25,
+              "NQR@EER": 54.24,
+              "NQR@SrcThr": 99.24,
+              "eer_thresh": 0.34058,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 1.96,
+            "drr_pgdu_pct": 50.0,
+            "cos_align_nocomp": 0.65812,
+            "cos_align_pgdu": 0.74953
+          },
+          "cam_0_eos": {
+            "mAP": 12.6,
+            "Rank-1": 16.43,
+            "n_gallery": 12368
+          }
+        },
+        "polar_reid_siglip2_cnnlr": {
+          "tag": "polar_reid_siglip2_cnnlr",
+          "trainable_params": 229376,
+          "elapsed_sec": 356.37,
+          "pgdu_fit_ms_per_step": 10.743,
+          "pgdu_applyQ_ms_per_step": 8.629,
+          "protocol_A_causal": {
+            "raw": {
+              "no_comp": {
+                "mAP": 3.57,
+                "Rank-1": 10.38,
+                "Rank-5": 17.02,
+                "Rank-10": 20.77,
+                "SC-FPR@5": 46.38,
+                "SC-share-of-FP@5": 50.61,
+                "NQR-AUROC": 54.11,
+                "NQR@EER": 52.67,
+                "NQR@SrcThr": 97.86,
+                "eer_thresh": 0.34399,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.66,
+                "Rank-1": 12.94,
+                "Rank-5": 20.35,
+                "Rank-10": 24.71,
+                "SC-FPR@5": 58.9,
+                "SC-share-of-FP@5": 65.92,
+                "NQR-AUROC": 58.85,
+                "NQR@EER": 55.81,
+                "NQR@SrcThr": 94.6,
+                "eer_thresh": 0.40332,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 4.23,
+                "Rank-1": 11.37,
+                "Rank-5": 19.4,
+                "Rank-10": 24.17,
+                "SC-FPR@5": 35.24,
+                "SC-share-of-FP@5": 38.95,
+                "NQR-AUROC": 59.74,
+                "NQR@EER": 56.9,
+                "NQR@SrcThr": 93.98,
+                "eer_thresh": 0.39624,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 165.15
+            },
+            "zcal": {
+              "no_comp": {
+                "mAP": 4.12,
+                "Rank-1": 10.97,
+                "Rank-5": 19.48,
+                "Rank-10": 24.1,
+                "SC-FPR@5": 43.99,
+                "SC-share-of-FP@5": 48.51,
+                "NQR-AUROC": 58.4,
+                "NQR@EER": 55.83,
+                "NQR@SrcThr": 36.55,
+                "eer_thresh": 4.42188,
+                "num_valid_q": 11659
+              },
+              "pgdu": {
+                "mAP": 4.75,
+                "Rank-1": 12.6,
+                "Rank-5": 20.64,
+                "Rank-10": 25.05,
+                "SC-FPR@5": 55.47,
+                "SC-share-of-FP@5": 61.97,
+                "NQR-AUROC": 60.33,
+                "NQR@EER": 57.23,
+                "NQR@SrcThr": 30.79,
+                "eer_thresh": 4.51562,
+                "num_valid_q": 11659
+              },
+              "oracle": {
+                "mAP": 5.46,
+                "Rank-1": 14.63,
+                "Rank-5": 25.26,
+                "Rank-10": 30.78,
+                "SC-FPR@5": 37.29,
+                "SC-share-of-FP@5": 42.59,
+                "NQR-AUROC": 56.17,
+                "NQR@EER": 54.36,
+                "NQR@SrcThr": 22.83,
+                "eer_thresh": 4.72266,
+                "num_valid_q": 11659
+              },
+              "drr_pct": 47.01
+            }
+          },
+          "protocol_B_retroactive_pgdu": {
+            "mAP": 4.6,
+            "Rank-1": 12.99,
+            "Rank-5": 20.07,
+            "Rank-10": 24.62,
+            "SC-FPR@5": 65.21,
+            "SC-share-of-FP@5": 72.78,
+            "NQR-AUROC": 58.39,
+            "NQR@EER": 56.0,
+            "NQR@SrcThr": 90.09,
+            "eer_thresh": 0.42847,
+            "num_valid_q": 11659
+          },
+          "end_of_stream_exact": {
+            "oracle": {
+              "mAP": 6.81,
+              "Rank-1": 19.98,
+              "Rank-5": 29.57,
+              "Rank-10": 34.6,
+              "SC-FPR@5": 54.37,
+              "SC-share-of-FP@5": 64.6,
+              "NQR-AUROC": 57.22,
+              "NQR@EER": 54.8,
+              "NQR@SrcThr": 59.66,
+              "eer_thresh": 0.51465,
+              "num_valid_q": 11659
+            },
+            "no_comp": {
+              "mAP": 4.26,
+              "Rank-1": 12.91,
+              "Rank-5": 21.07,
+              "Rank-10": 25.53,
+              "SC-FPR@5": 57.86,
+              "SC-share-of-FP@5": 64.26,
+              "NQR-AUROC": 57.05,
+              "NQR@EER": 54.89,
+              "NQR@SrcThr": 97.78,
+              "eer_thresh": 0.36719,
+              "num_valid_q": 11659
+            },
+            "pgdu": {
+              "mAP": 5.33,
+              "Rank-1": 15.46,
+              "Rank-5": 23.84,
+              "Rank-10": 28.97,
+              "SC-FPR@5": 60.76,
+              "SC-share-of-FP@5": 69.23,
+              "NQR-AUROC": 58.5,
+              "NQR@EER": 55.93,
+              "NQR@SrcThr": 95.6,
+              "eer_thresh": 0.40283,
+              "num_valid_q": 11659
+            },
+            "unpaired_mean": {
+              "mAP": 5.32,
+              "Rank-1": 15.46,
+              "Rank-5": 24.18,
+              "Rank-10": 28.9,
+              "SC-FPR@5": 57.46,
+              "SC-share-of-FP@5": 65.48,
+              "NQR-AUROC": 57.28,
+              "NQR@EER": 55.19,
+              "NQR@SrcThr": 99.22,
+              "eer_thresh": 0.36255,
+              "num_valid_q": 11659
+            },
+            "stride_fifo64": {
+              "mAP": 4.31,
+              "Rank-1": 12.99,
+              "Rank-5": 21.13,
+              "Rank-10": 25.58,
+              "SC-FPR@5": 57.82,
+              "SC-share-of-FP@5": 64.27,
+              "NQR-AUROC": 57.05,
+              "NQR@EER": 54.89,
+              "NQR@SrcThr": 97.78,
+              "eer_thresh": 0.36719,
+              "num_valid_q": 11659
+            },
+            "drift_gap_mAP": 2.55,
+            "drr_pgdu_pct": 41.96,
+            "cos_align_nocomp": 0.74831,
+            "cos_align_pgdu": 0.80613
+          },
+          "cam_0_eos": {
+            "mAP": 13.71,
+            "Rank-1": 17.48,
+            "n_gallery": 12368
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+title: "POLAR-ReID: Polar One-Hop Long-Horizon Anchored Test-Time Adaptation for Streaming Person Re-Identification"
+message: "If you use this codebase, evaluation protocols, or pretrained checkpoints in your research, please cite this work."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Hao
+    orcid: "https://orcid.org/0009-0003-4621-4944"
+    affiliation: "Independent Researcher, Suzhou, China"
+    email: "saniceech@gmail.com"
+repository-code: "https://github.com/Sharizilla/POLAR-ReID"
+url: "https://huggingface.co/Sanicee/POLAR-ReID"
+doi: "10.5281/zenodo.24911169"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24911169"
+    description: "Zenodo software archive DOI for POLAR-ReID v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.24911168"
+    description: "Zenodo concept DOI for all software versions of POLAR-ReID"
+  - type: doi
+    value: "10.5281/zenodo.24911319"
+    description: "Zenodo preprint DOI (v1.0) for POLAR-ReID"
+abstract: >-
+  Official PyTorch implementation, experimental result logs, and figure generation
+  scripts for POLAR-ReID, a causal, image-free streaming test-time adaptation
+  framework for cross-domain person re-identification combining Color-Protected
+  Semantic Referee (ORPS), Uncertainty-Gated Streaming TTA with frozen-phi0
+  adaptive anchoring (UG-SSA), and O(1) one-hop Newton-Schulz polar drift
+  unification (OH-PGDU, implemented as DirectOneHopPGDU).
+keywords:
+  - person re-identification
+  - test-time adaptation
+  - streaming test-time adaptation
+  - representation drift compensation
+  - polar decomposition
+  - vision-language models
+  - video surveillance
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+preferred-citation:
+  type: generic
+  title: "POLAR-ReID: Polar One-Hop Long-Horizon Anchored Test-Time Adaptation for Streaming Person Re-Identification"
+  authors:
+    - family-names: Chen
+      given-names: Hao
+      orcid: "https://orcid.org/0009-0003-4621-4944"
+      affiliation: "Independent Researcher, Suzhou, China"
+      email: "saniceech@gmail.com"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24911319"
+  url: "https://doi.org/10.5281/zenodo.24911319"
+  publisher:
+    name: "Zenodo"

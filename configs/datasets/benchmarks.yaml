@@ -1,0 +1,35 @@
+# Reference Benchmark Registry (pass --data_root or set env REID_DATA_ROOT)
+# Compliant benchmarks ONLY (DukeMTMC-reID is strictly excluded).
+
+benchmarks:
+  market1501:
+    display_name: "Market-1501"
+    default_source_ckpt: "auto:msmt17_clipreid"
+    num_cameras: 6
+    stream_modes: ["stride_cam_seq", "iid"]
+  msmt17:
+    display_name: "MSMT17 (V1)"
+    default_source_ckpt: "auto:market1501_clipreid"
+    num_cameras: 15
+    stream_modes: ["stride_cam_seq", "iid"]
+  cuhk03_detected:
+    display_name: "CUHK03-NP (Detected)"
+    default_source_ckpt: "auto:msmt17_clipreid"
+    num_cameras: 2
+    stream_modes: ["stride_cam_seq", "iid"]
+  cuhk03_labeled:
+    display_name: "CUHK03-NP (Labeled)"
+    default_source_ckpt: "auto:msmt17_clipreid"
+    num_cameras: 2
+    stream_modes: ["stride_cam_seq", "iid"]
+  personx:
+    display_name: "PersonX (v1)"
+    default_source_ckpt: "auto:msmt17_clipreid"
+    num_cameras: 6
+    stream_modes: ["stride_cam_seq", "iid"]
+  personx_to_market:
+    display_name: "PersonX -> Market-1501 (Synthetic-to-Real)"
+    target_dataset: "market1501"
+    default_source_ckpt: "auto:personx_clipreid"
+    num_cameras: 6
+    stream_modes: ["stride_cam_seq", "iid"]

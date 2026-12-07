@@ -1,0 +1,36 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Datasets & Large Model Checkpoints (hosted on Hugging Face Hub, NEVER commit to Git!)
+/data/
+/datasets/
+/checkpoints/
+/weights/
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+*.mat
+*.h5
+*.hdf5
+
+# Secrets & Logs
+.env
+*.env
+secrets.env
+*.log
+wandb/
+runs/
+
+# Local Diagnostic Outputs
+results/orps_diagnostics_out.json

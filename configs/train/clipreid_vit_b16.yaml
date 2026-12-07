@@ -1,0 +1,39 @@
+# Source-Domain CLIP-ReID ViT-B/16 Training Configuration
+# Change `dataset` (market1501 | msmt17 | cuhk03_detected | cuhk03_labeled | personx)
+# and run: python train/train_source.py --config configs/train/clipreid_vit_b16.yaml
+
+dataset: market1501
+data_root: ${REID_DATA_ROOT:-./data}
+output_dir: ./checkpoints
+clip_backbone: openai/clip-vit-base-patch16
+
+model:
+  img_size: [256, 128]
+  patch_size: 16
+  stride_size: 16
+  id_loss_weight: 0.25
+  triplet_loss_weight: 1.0
+  i2t_loss_weight: 1.0
+  triplet_margin: 0.3
+  label_smoothing: 0.1
+
+stage1_prompt:
+  # Computes closed-form frozen CLIP 512-D per-ID class prototypes in one pass (fast I2T anchor proxy)
+  enabled: true
+
+stage2_visual:
+  epochs: 60
+  batch_size: 64
+  num_instances: 4
+  lr: 5.0e-6
+  fc_lr_mult: 10.0
+  weight_decay: 1.0e-4
+  warmup_epochs: 5
+  milestones: [30, 50]
+  gamma: 0.1
+  eval_every: 10
+
+runtime:
+  amp_bf16: true
+  num_workers: 6
+  seed: 42

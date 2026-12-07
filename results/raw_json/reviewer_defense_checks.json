@@ -1,0 +1,221 @@
+{
+  "timestamp": "2026-12-06 20:14:33",
+  "device": "NVIDIA GeForce RTX 3090",
+  "cohesion_window_sensitivity": {
+    "market1501_stride": {
+      "win_0.28_0.38": {
+        "eos_map": 56.89,
+        "eos_r1": 78.38,
+        "sc_fpr5": 13.18,
+        "nqr_auroc": 92.46,
+        "cam0_map": 67.51,
+        "pa_z_map": 49.07,
+        "pb_map": 51.31,
+        "eos_pgdu_map": 52.23,
+        "eos_nocomp_map": 43.94,
+        "eos_drr": 64.0,
+        "elapsed_sec": 150.54
+      },
+      "win_0.30_0.40": {
+        "eos_map": 56.93,
+        "eos_r1": 78.53,
+        "sc_fpr5": 13.18,
+        "nqr_auroc": 92.39,
+        "cam0_map": 67.59,
+        "pa_z_map": 49.07,
+        "pb_map": 51.35,
+        "eos_pgdu_map": 52.11,
+        "eos_nocomp_map": 43.58,
+        "eos_drr": 63.9,
+        "elapsed_sec": 150.29
+      },
+      "win_0.32_0.42": {
+        "eos_map": 56.87,
+        "eos_r1": 78.5,
+        "sc_fpr5": 13.19,
+        "nqr_auroc": 92.42,
+        "cam0_map": 67.56,
+        "pa_z_map": 49.03,
+        "pb_map": 51.32,
+        "eos_pgdu_map": 52.2,
+        "eos_nocomp_map": 43.75,
+        "eos_drr": 64.4,
+        "elapsed_sec": 150.23
+      }
+    },
+    "msmt17_iid": {
+      "win_0.28_0.38": {
+        "eos_map": 23.28,
+        "eos_r1": 49.88,
+        "sc_fpr5": 18.83,
+        "nqr_auroc": 61.35,
+        "cam0_map": 36.04,
+        "pa_z_map": 23.37,
+        "pb_map": 23.96,
+        "eos_pgdu_map": 23.83,
+        "eos_nocomp_map": 19.29,
+        "eos_drr": 113.8,
+        "elapsed_sec": 682.59
+      },
+      "win_0.30_0.40": {
+        "eos_map": 23.68,
+        "eos_r1": 50.54,
+        "sc_fpr5": 19.23,
+        "nqr_auroc": 61.63,
+        "cam0_map": 36.58,
+        "pa_z_map": 23.6,
+        "pb_map": 24.19,
+        "eos_pgdu_map": 24.08,
+        "eos_nocomp_map": 19.46,
+        "eos_drr": 109.5,
+        "elapsed_sec": 679.93
+      },
+      "win_0.32_0.42": {
+        "eos_map": 24.01,
+        "eos_r1": 50.9,
+        "sc_fpr5": 19.45,
+        "nqr_auroc": 61.85,
+        "cam0_map": 36.96,
+        "pa_z_map": 23.76,
+        "pb_map": 24.34,
+        "eos_pgdu_map": 24.25,
+        "eos_nocomp_map": 19.67,
+        "eos_drr": 105.5,
+        "elapsed_sec": 680.06
+      }
+    }
+  },
+  "resnet50_ibn_a_frozen_cohesion": {
+    "msmt17_to_market_stride": {
+      "mean_rho0": 0.5826,
+      "min_rho0": 0.5365,
+      "max_rho0": 0.6472,
+      "n_samples": 77
+    },
+    "market_to_msmt17_stride": {
+      "mean_rho0": 0.6031,
+      "min_rho0": 0.4915,
+      "max_rho0": 0.6964,
+      "n_samples": 321
+    },
+    "market_to_msmt17_iid": {
+      "mean_rho0": 0.4872,
+      "min_rho0": 0.4708,
+      "max_rho0": 0.6438,
+      "n_samples": 321
+    }
+  },
+  "queue_fairness_reservoir": {
+    "market_stride_temp_reservoir": {
+      "engine_type": "temp_reservoir",
+      "stream_mode": "stride_cam_seq",
+      "eos_map": 48.22,
+      "eos_r1": 71.59,
+      "sc_fpr5": 18.91,
+      "nqr_auroc": 89.53,
+      "pa_z_map": 36.59,
+      "eos_nocomp_map": 41.81,
+      "cam0_map": 60.96,
+      "elapsed_sec": 84.5
+    },
+    "market_stride_sar_reservoir": {
+      "engine_type": "sar_reservoir",
+      "stream_mode": "stride_cam_seq",
+      "eos_map": 52.66,
+      "eos_r1": 74.97,
+      "sc_fpr5": 16.54,
+      "nqr_auroc": 90.94,
+      "pa_z_map": 38.86,
+      "eos_nocomp_map": 42.73,
+      "cam0_map": 63.88,
+      "elapsed_sec": 118.53
+    }
+  },
+  "synthetic_burst_stress": {
+    "burst_guard_on": {
+      "enable_burst_guard": true,
+      "injected_burst_batches": 12,
+      "burst_skips": 11,
+      "eos_map": 55.93,
+      "eos_r1": 77.4,
+      "sc_fpr5": 13.45,
+      "eos_pgdu_map": 52.02,
+      "eos_nocomp_map": 43.61,
+      "cam0_map": 66.46,
+      "elapsed_sec": 134.34
+    },
+    "burst_guard_off": {
+      "enable_burst_guard": false,
+      "injected_burst_batches": 12,
+      "burst_skips": 0,
+      "eos_map": 56.16,
+      "eos_r1": 77.61,
+      "sc_fpr5": 13.45,
+      "eos_pgdu_map": 52.29,
+      "eos_nocomp_map": 44.34,
+      "cam0_map": 66.72,
+      "elapsed_sec": 134.35
+    }
+  },
+  "paired_stage1_vs_stage2": {
+    "market1501_stride": {
+      "dataset": "market1501",
+      "steps": 309,
+      "eos_oracle_map": 56.89,
+      "eos_nocomp_map": 44.04,
+      "stage1_eos_pgdu": 52.24,
+      "stage2_eos_pgdu": 52.25,
+      "delta_eos_pgdu": 0.01,
+      "stage1_drr": 63.8,
+      "stage2_drr": 63.9,
+      "stage1_pa_z": 49.02,
+      "stage2_pa_z": 49.03,
+      "delta_pa_z": 0.01,
+      "stage1_cos": 0.9214,
+      "stage2_cos": 0.9219,
+      "delta_cos": 0.0006,
+      "elapsed_sec": 130.99
+    },
+    "personx_stride": {
+      "dataset": "personx",
+      "steps": 482,
+      "eos_oracle_map": 66.52,
+      "eos_nocomp_map": 54.72,
+      "stage1_eos_pgdu": 60.59,
+      "stage2_eos_pgdu": 60.59,
+      "delta_eos_pgdu": 0.0,
+      "stage1_drr": 49.7,
+      "stage2_drr": 49.7,
+      "stage1_pa_z": 61.73,
+      "stage2_pa_z": 61.69,
+      "delta_pa_z": -0.04,
+      "stage1_cos": 0.9214,
+      "stage2_cos": 0.9214,
+      "delta_cos": 0.0,
+      "elapsed_sec": 205.99
+    },
+    "msmt17_stride": {
+      "dataset": "msmt17",
+      "steps": 1284,
+      "eos_oracle_map": 26.79,
+      "eos_nocomp_map": 18.5,
+      "stage1_eos_pgdu": 24.57,
+      "stage2_eos_pgdu": 24.57,
+      "delta_eos_pgdu": 0.0,
+      "stage1_drr": 73.2,
+      "stage2_drr": 73.2,
+      "stage1_pa_z": 23.3,
+      "stage2_pa_z": 23.31,
+      "delta_pa_z": 0.01,
+      "stage1_cos": 0.9147,
+      "stage2_cos": 0.9149,
+      "delta_cos": 0.0002,
+      "elapsed_sec": 558.06
+    }
+  },
+  "orps_dual_color_slot_retention": {
+    "self_vl_upper_color": 1.000033,
+    "self_vl_lower_color": 1.000032
+  },
+  "total_elapsed_sec": 4023.21
+}

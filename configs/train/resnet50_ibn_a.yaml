@@ -1,0 +1,30 @@
+# Source-Domain Pure-Visual CNN Training Configuration (ResNet-50-IBN-a & ResNet-50 BoT)
+# Run via unified entry point:
+#   python train/run_train.py --backbone resnet50_ibn_a --dataset msmt17 --data_root ./data
+#   python train/run_train.py --backbone resnet50_ibn_a --dataset market1501 --data_root ./data
+
+backbone: resnet50_ibn_a          # resnet50_ibn_a (120ep, Table III) | resnet50_bot (60ep archive)
+dataset: msmt17                   # market1501 | msmt17 | cuhk03_detected | cuhk03_labeled | personx
+data_root: ${REID_DATA_ROOT:-./data}
+output_dir: ./checkpoints
+
+model:
+  img_size: [256, 128]
+  last_stride: 1
+  feat_dim: 2048
+  label_smoothing: 0.1
+  triplet_margin: 0.3
+
+training:
+  epochs: 120                     # 120 for resnet50_ibn_a; 60 for resnet50_bot
+  batch_size: 64                  # P=16 identities x K=4 instances
+  num_instances: 4
+  lr: 3.5e-4
+  weight_decay: 5.0e-4
+  warmup_epochs: 10
+  milestones: [40, 70, 100]       # decay factors [0.1, 0.03, 0.01]; [30, 50] when epochs <= 60
+
+runtime:
+  amp_bf16: true                  # bf16 autocast without GradScaler
+  num_workers: 6
+  seed: 42

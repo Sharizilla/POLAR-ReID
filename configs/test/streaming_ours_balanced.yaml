@@ -1,0 +1,45 @@
+# [Ablation Baseline — Fixed Anchor a=0.35]
+# For the main paper's default single-config adaptive method, see `streaming_polar_unified.yaml`.
+# Locked exclusively on Market-1501; zero tuning on unseen target domains.
+
+preset_name: universal_balanced_a035
+stream_mode: both              # stride_cam_seq | iid | both
+batch_size: 64
+seed: 42
+
+tta:
+  method: ug_ssa_self
+  adapt_mode: lora_last6
+  lr: 2.0e-4
+  w_feat_anchor: 0.35
+  w_l2sp: 0.8
+  w_view: 0.4
+  w_pos: 1.0
+  w_distill: 2.0
+  w_hard_neg: 0.6
+  max_pos_per_row: 4
+  use_full_ugssa: true
+  use_adaptive_anchor: false
+  use_reservoir: true
+  use_abstention_nce: true
+  use_recip_distill: true
+  require_mnn_pos: true
+  adaptive_thresholds: true
+  alpha_recip: 0.45
+  eta_sem: 0.14
+
+orps:
+  orps_lambda: 10.0
+  cal_temp: 35.0
+  sigma_stab: 0.12
+  top_r: 12
+
+pgdu:
+  type: direct_one_hop
+  ema_beta: 0.97
+  lambda_r: 0.002
+  lambda_s: 0.05
+  n0_shrink: 0.15
+  gamma: 0.5
+  ns_iters: 12
+  recompute_every: 1           # 2 on MSMT17 (N_gallery > 40,000)
